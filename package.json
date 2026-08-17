@@ -8,5 +8,8 @@
     "build:analytics": ".venv/bin/python src/build_attention_panel.py && .venv/bin/python src/fit_attention_model.py",
     "build": ".venv/bin/python src/build_club_profiles.py && .venv/bin/python src/build_activation_playbooks.py && .venv/bin/python src/build_executive_memos.py && .venv/bin/python src/build_web_release.py",
     "validate": ".venv/bin/python src/validate_release.py"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
   }
 }
